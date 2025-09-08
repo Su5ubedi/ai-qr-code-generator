@@ -1,5 +1,5 @@
 # QR Code Generator for Biox Systems
-# Simple application to generate QR codes from URL input
+# Application to generate QR codes from URL input
 
 import qrcode
 
