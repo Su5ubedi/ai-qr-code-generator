@@ -1,0 +1,10 @@
+# Virtual environments
+venv/
+env/
+.venv
+.env
+
+# Generated QR code images
+*.png
+*.jpg
+*.jpeg

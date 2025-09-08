@@ -1,0 +1,16 @@
+{
+    "name": "QR Code Generator",
+    "version": "1.0.0",
+    "description": "Simple QR code generator for Biox Systems - converts URLs to QR codes",
+    "author": "Your Name",
+    "company": "Biox Systems",
+    "website": "https://www.bioxsystems.com/",
+    "python_version": ">=3.7",
+    "dependencies": [
+        "qrcode[pil]==7.4.2",
+        "Pillow==10.0.1"
+    ],
+    "main_file": "qr_generator.py",
+    "license": "MIT",
+    "created_date": "2025-09-07"
+}
